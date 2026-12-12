@@ -3,7 +3,7 @@
 
 package:
   name: r-optextras
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 59006383860826be502ea8757e39ed94338f04d246c4fc398a088e004d8b13eb
 
 build:
-  number: 5
+  number: 6
   noarch: generic
   rpaths:
     - lib/R/lib/
